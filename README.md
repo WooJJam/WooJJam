@@ -13,7 +13,7 @@
 <!-- BLOG-POST-LIST:START -->
 <div align='left'>
 
-Today: 2 | Yesterday: 7 | Total: 7,932
+Today: 13 | Yesterday: 7 | Total: 7,943
 
 </div>
 
